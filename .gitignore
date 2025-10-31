@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+Docker/*.db
+coverage
+.nyc_output
+.tmp
